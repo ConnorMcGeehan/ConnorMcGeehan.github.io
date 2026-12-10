@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Connor McGeehan, Senior CS and Math major at Ithaca College.">
+    <title>Connor McGeehan | Software Engineering</title>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Connor McGeehan | Software Engineering">
+    <meta property="og:description" content="Connor McGeehan, Senior CS and Math major at Ithaca College.">
+    <meta property="og:url" content="https://connormcgeehan.github.io/">
+    <meta property="og:image" content="https://connormcgeehan.github.io/assets/headshot.jpg">
+    <meta property="og:image:alt" content="Headshot of Connor McGeehan">
+    <meta property="og:site_name" content="Connor McGeehan">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="hero layout-width">
+        <div class="hero-copy">
+          <p class="eyebrow">Software engineering · Data</p>
+          <h1>Connor McGeehan</h1>
+          <p class="headline">Senior CS and Math major at Ithaca College</p>
+          <nav class="contact-links" aria-label="Contact and profile links">
+            <a class="button button-primary" href="assets/resume_2026.pdf" download>Resume</a>
+            <a class="button" href="https://github.com/ConnorMcGeehan">GitHub</a>
+            <a class="button" href="https://www.linkedin.com/in/connor-mcgeehan-492499296">LinkedIn</a>
+            <a class="button" href="mailto:cmcgeehan2421@gmail.com">Email</a>
+          </nav>
+        </div>
+        <img class="headshot" src="assets/headshot.jpg" alt="Headshot of Connor McGeehan">
+      </div>
+    </header>
+
+    <main class="layout-width">
+      <section class="about" aria-labelledby="about-heading">
+        <p class="eyebrow">Profile</p>
+        <h2 id="about-heading">About</h2>
+        <div class="about-copy">
+          <p>I am pursuing a degree in Computer Science and Mathematics at Ithaca College, where I am also a student-athlete and team captain in cross country and track and field. My software engineering experience includes internships at Booz Allen Hamilton, where I worked on applications for network patching and satellite telemetry. I built interactive dashboard elements with React and D3.js and collaborated on backend design. I enjoy taking on challenging problems and continuing to learn. I am especially interested in software engineering and working with data, using programming and statistical methods to better understand complex problems. I also serve as a mathematics teaching assistant, helping students with course material and data analysis techniques.</p>
+        </div>
+      </section>
+
+      <section class="resume-section experience" aria-labelledby="experience-heading">
+        <p class="eyebrow">Professional background</p>
+        <h2 id="experience-heading">Experience</h2>
+        <div class="experience-list">
+          <article class="experience-item">
+            <div class="entry-heading">
+              <div>
+                <h3>Software Engineering Intern</h3>
+                <p class="entry-organization">Booz Allen Hamilton · Annapolis Junction, MD</p>
+              </div>
+              <p class="entry-date">Jun 2026-Aug 2026</p>
+            </div>
+            <ul>
+              <li>Worked with team of five interns to create a proof-of-concept for an omni-patching application to be used in ICS/OT environments, presented our work to company executives</li>
+              <li>Created dashboard with React and d3.js to catalog all devices detected on a network, and identified which ones needed to be patched as well as searching for known CVEs</li>
+              <li>Collaborated to design and optimize the backend in order to allow patches to be securely uploaded and stored until being pushed to a connected device</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="entry-heading">
+              <div>
+                <h3>Teaching Assistant</h3>
+                <p class="entry-organization">Ithaca College Mathematics Department · Ithaca, NY</p>
+              </div>
+              <p class="entry-date">Aug 2024-Dec 2025</p>
+            </div>
+            <ul>
+              <li>Assist faculty with the Linear Algebra and Statistics for Health, Life, and Social Sciences courses</li>
+              <li>Host office hours to offer one-on-one assistance with course materials, RStudio, and other data analysis techniques</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="entry-heading">
+              <div>
+                <h3>Software Engineering Intern</h3>
+                <p class="entry-organization">Booz Allen Hamilton · Annapolis Junction, MD</p>
+              </div>
+              <p class="entry-date">Jun 2025-Aug 2025</p>
+            </div>
+            <ul>
+              <li>Collaborated with team to develop a full-stack project that processed RF satellite transmissions, stored telemetry data, and allowed users to visualize satellite status through an interactive dashboard. Presented project to company leadership, placed 1st out of 5 local teams</li>
+              <li>Utilized d3.js and React to create globe element of the dashboard that displays satellite location</li>
+              <li>Wrote script to demodulate telemetry transmissions to add AX.25 processing capabilities</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects" aria-labelledby="projects-heading">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="projects-heading">Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <img class="project-image" src="assets/county_victory_margin_2016.png" alt="Map of county-level election victory margins for 2016">
+            <div class="project-content">
+              <h3>County-Level Election Database</h3>
+              <p>This project stores federal election results by county so they can be analyzed across years and geographic relationships. As a proof of concept, I collected presidential election data from 2004–2024 for West Virginia, Ohio, and Pennsylvania. I set up the database on a Linux VM hosted on a DigitalOcean droplet and helped design its schema and E-R diagram.</p>
+              <p class="project-result">The database supports multiple types of elections, and I began visualizing presidential results with GIS data.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>PostgreSQL</li><li>Python</li><li>Ubuntu</li><li>QGIS</li>
+              </ul>
+              <a class="project-link" href="https://github.com/ConnorMcGeehan/election-database">View project on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-content">
+              <h3>DIII XC All-American Predictor</h3>
+              <p>This project used runners' race histories to predict whether they would earn All-American status at the 2025 DIII XC National Meet. I collected and cleaned data from the LACCTiC API, created a logistic regression model using collected and calculated variables, and helped present the results.</p>
+              <p class="project-result">The model had 70% accuracy in predicting All-Americans, defined as the top 40 finishers.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>Python</li><li>R</li><li>Logistic regression</li>
+              </ul>
+              <a class="project-link" href="https://github.com/ConnorMcGeehan/DIII_XC_Nationals">View project on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img class="project-image" src="assets/loss_func.jpg" alt="Loss function surface and contour plots with controls for weights and regularization">
+            <div class="project-content">
+              <h3>Loss Function Explorer</h3>
+              <p>I built this tool as my Calc III final project to help students explore a loss function by changing its weights and regularization term. The project also includes a report explaining the math and reasoning behind the tool.</p>
+              <p class="project-result">The explorer gives students a way to examine how the loss function responds to their adjustments.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>Python</li><li>Matplotlib</li><li>LaTeX</li>
+              </ul>
+              <a class="project-link" href="https://github.com/ConnorMcGeehan/calcIII-visualizations">View project on GitHub</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="resume-section education" aria-labelledby="education-heading">
+        <p class="eyebrow">Academic background</p>
+        <h2 id="education-heading">Education</h2>
+        <article class="education-item">
+          <div class="entry-heading">
+            <div>
+              <h3>Bachelor of Arts in Computer Science and Mathematics</h3>
+              <p class="entry-organization">Ithaca College · Ithaca, NY</p>
+            </div>
+            <p class="entry-date">Expected May 2027</p>
+          </div>
+          <p class="education-gpa">Major GPA: 4.0/4.0 <span aria-hidden="true">|</span> Overall: 3.9/4.0</p>
+          <p>Athlete and Team Captain, Varsity Cross Country, Indoor &amp; Outdoor Track and Field, Ithaca College</p>
+        </article>
+      </section>
+
+      <section class="resume-section skills" aria-labelledby="skills-heading">
+        <p class="eyebrow">Tools and strengths</p>
+        <h2 id="skills-heading">Skills</h2>
+        <dl class="skill-list">
+          <div><dt>Programming Languages &amp; Tools</dt><dd>Python, Java, C, R, SQL, Git, React, d3.js</dd></div>
+          <div><dt>Statistical Analysis &amp; Modeling</dt><dd>Regression analysis, hypothesis testing, predictive models</dd></div>
+          <div><dt>Leadership &amp; Communication</dt><dd>Team Leadership, presentation, collaboration, problem-solving</dd></div>
+        </dl>
+      </section>
+
+      <section class="resume-section contact" aria-labelledby="contact-heading">
+        <p class="eyebrow">Get in touch</p>
+        <h2 id="contact-heading">Contact</h2>
+        <p>For professional inquiries, reach me by email or connect on LinkedIn.</p>
+        <div class="contact-links">
+          <a class="button button-primary" href="mailto:cmcgeehan2421@gmail.com">Email Connor</a>
+          <a class="button" href="https://www.linkedin.com/in/connor-mcgeehan-492499296">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
